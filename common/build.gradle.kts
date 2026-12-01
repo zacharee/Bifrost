@@ -1,5 +1,4 @@
 import com.codingfeline.buildkonfig.compiler.FieldSpec.Type.STRING
-import org.gradle.kotlin.dsl.androidComponents
 import org.jetbrains.kotlin.gradle.dsl.JvmTarget
 
 plugins {
