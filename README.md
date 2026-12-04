@@ -3,31 +3,19 @@
 * Thank you [VanVuong41429](https://github.com/VanVuong41429) for contributing so many TACs!
 * Thank you [henr1kas](https://github.com/henr1kas) for the download method that doesn't require IMEIs!
 
-# Bifrost – Samsung Firmware Downloader
-This is yet another firmware downloader for Samsung devices, but it has some special features.
+# Dragon Fast – Samsung Firmware Downloader
+Dragon Fast is a cross-platform Samsung firmware downloader based on Bifrost, with a shared interface for Android, Windows, and Debian-based Linux.
 
-For one, it's cross-platform. Bifrost runs on Windows, Linux, macOS, and even Android! 
+Most of Dragon Fast's firmware functionality is based on [Samloader](https://github.com/nlscc/samloader). The Python code has been converted to Kotlin and tweaked to take advantage of some of Kotlin's features.
 
-Bifrost is also a graphical program, with a shared UI across all supported platforms.
-
-Most of the functionality in Bifrost is based on [Samloader](https://github.com/nlscc/samloader). The Python code has been converted to Kotlin and tweaked to take advantage of some of Kotlin's features.
-
-Bifrost uses Jetpack Compose, JetBrains Compose for Desktop, and Kotlin Multiplatform to create a shared codebase for all supported platforms.
+Dragon Fast uses Jetpack Compose, JetBrains Compose for Desktop, and Kotlin Multiplatform to create a shared codebase for all supported platforms.
 
 # Support
 
 Enjoying the app? [Donate here](https://www.paypal.com/donate/?hosted_button_id=EWAPDSENZ7U44).
 
 # Download
-For Windows, macOS, and Linux, you can download from https://bifrost.zwander.dev.
-
-For macOS and Linux, you can also install using [Homebrew](https://brew.sh/):
-
-```bash
-brew install --cask bifrost
-```
-
-Alternatively, check the [Releases page](https://github.com/zacharee/SamloaderKotlin/releases) for binaries.
+Download the Windows, Debian (`.deb`), and Android builds from the [Dragon Fast releases](https://github.com/SaneHyuke/Bifrost/releases).
 
 If you want to run this on iOS or use the iOS version on macOS, you can sign up for the TestFlight version [here](https://testflight.apple.com/join/PVmWZNZn). Note that this version may not receive the same frequency of updates as the rest.
 
@@ -66,16 +54,16 @@ Release notes are available in [CHANGELOG.md](CHANGELOG.md).
 
 # FAQ & Troubleshooting
 
-## Bifrost isn't downloading watch firmware.
-Unfortunately, Samsung doesn't serve the full firmware files for watches, so Bifrost can't download them.
+## Dragon Fast isn't downloading watch firmware.
+Unfortunately, Samsung doesn't serve the full firmware files for watches, so Dragon Fast can't download them.
 
-## Bifrost is returning error 400/401 when downloading
+## Dragon Fast is returning error 400/401 when downloading
 These errors are on Samsung's end. If you can, try using a different region/CSC.
 
-## Bifrost is returning error 403 when checking for updates
+## Dragon Fast is returning error 403 when checking for updates
 These errors are on Samsung's end. Samsung may no longer be serving firmware for your device or may not have started serving firmware yet. Try a different region/CSC if possible and check to make sure your model number is correct.
 
-## Bifrost opens to a blank screen on Windows
+## Dragon Fast opens to a blank screen on Windows
 On certain GPUs, Jetpack Compose/Skia has trouble rendering. Try running the program as an administrator.
 
 If you have switchable graphics, try using a different GPU.
@@ -98,16 +86,6 @@ Using the above examples, the first has a current CSC of XAA and a firmware CSC 
 Use the CSC picker dialog (the button that looks like a list inside the "Region" text field).  
 You can search for your country or region in there and see the different CSCs used. If there are specific carriers associated with a CSC, they'll also be shown.
 
-## Why is my antivirus flagging the app?
-Certain antivirus programs may flag Bifrost as malware. This is (hopefully obviously) a false positive.
-
-There's a trojan horse malware family named Bifrost, which is part of the greater Bifrose family.  
-Antivirus programs flagging Bifrost (this app) seem to be doing it solely based on this app having the same name as the malware.
-
-Bifrost (the malware) only affects Windows systems and has limited functionality after Windows XP. For more information, see [this Wikipedia article](https://en.wikipedia.org/wiki/Bifrost_(Trojan_horse)).
-
-Bifrost (this app) does not contain malware. You can verify this by browsing through the source code or by compiling it yourself using the instructions below.
-
 # Building
 Building this project should be fairly easy.
 
@@ -118,7 +96,7 @@ Building this project should be fairly easy.
 ## Desktop
 
 ### Conveyor
-Bifrost makes use of [Conveyor](https://www.hydraulic.dev/) to create binaries for different desktop platforms.
+Dragon Fast makes use of [Conveyor](https://www.hydraulic.dev/) to create binaries for different desktop platforms.
 
 Conveyor can build for Windows and Linux from any host OS, but macOS is required to build for macOS.
 
@@ -146,18 +124,18 @@ Alternatively, you can run a debug binary by executing the `:desktop:run` task.
 ### Command Line:
 1. Open the Terminal view in Android Studio (bottom-left).
 2. Enter `gradlew :android:build` on Windows or `./gradlew :android:build` on macOS and Linux.
-3. Once it finishes building, go to `android/build/outputs/apk/debug` and install `android-debug.apk`.
+3. Once it finishes building, go to `android/build/outputs/apk/debug` and install `dragon_fast_android_<VERSION>-debug.apk`.
 
 ### GUI:
 1. Open the Gradle view in Android Studio (top-right).
 2. Expand the project, then expand "android".
 3. Expand "Tasks," then "build," and double-click "build".
-4. Once it finishes building, go to `android/build/outputs/apk/debug` and install `android-debug.apk`.
+4. Once it finishes building, go to `android/build/outputs/apk/debug` and install `dragon_fast_android_<VERSION>-debug.apk`.
 
 # Running
 
 ## Android
-Download `bifrost_android_<VERSION>.apk` and install it.
+Download `dragon_fast_android_<VERSION>.apk` and install it.
 
 ## Windows
 - On Intel or AMD devices, download the .zip ending in `windows-amd64`.
@@ -175,7 +153,7 @@ For Intel or AMD devices, download the `amd64` variant. For ARM64 devices, choos
 
 # Translating
 
-Bifrost uses Weblate for translations.
+Dragon Fast uses the existing Bifrost Weblate project for translations.
 
 Help translate Bifrost to your language on the [project page](https://hosted.weblate.org/engage/bifrost/)!
 

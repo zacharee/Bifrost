@@ -9,7 +9,8 @@ extra["javaVersionEnum"] = JavaVersion.VERSION_21
 
 extra["groupName"] = "tk.zwander"
 extra["packageName"] = "tk.zwander.samsungfirmwaredownloader"
-extra["appName"] = "Bifrost"
+extra["appName"] = "Dragon Fast"
+extra["appDataDirectoryName"] = "Bifrost"
 
 extra["bugsnagJvmApiKey"] = "a5b9774e86bc615c2e49a572b8313489"
 extra["bugsnagAndroidApiKey"] = "3e0ed592029da1d5cc9b52160ef702ea"

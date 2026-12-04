@@ -139,7 +139,7 @@ tasks.named<hydraulic.conveyor.gradle.WriteConveyorConfigTask>("writeConveyorCon
 
     doLast {
         val config = StringBuilder()
-        config.appendLine("app.fsname = bifrost")
+        config.appendLine("app.fsname = dragon-fast")
         config.appendLine("app.display-name = ${project.rootProject.extra["appName"]}")
         config.appendLine("app.rdns-name = ${project.rootProject.extra["packageName"]}")
         destination.get().asFile.appendText(config.toString())

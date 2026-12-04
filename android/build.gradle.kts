@@ -78,6 +78,6 @@ kotlin {
 
 afterEvaluate {
     base {
-        archivesName.set("bifrost_android_${android.defaultConfig.versionName}")
+        archivesName.set("dragon_fast_android_${android.defaultConfig.versionName}")
     }
 }

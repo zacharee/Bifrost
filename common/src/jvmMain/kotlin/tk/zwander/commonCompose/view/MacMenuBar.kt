@@ -54,7 +54,7 @@ fun FrameWindowScope.MacMenuBar(
                 Item(
                     text = stringResource(Res.string.github),
                     onClick = {
-                        UrlHandler.launchUrl("https://github.com/zacharee/SamloaderKotlin")
+                        UrlHandler.launchUrl("https://github.com/SaneHyuke/Bifrost")
                     },
                 )
 

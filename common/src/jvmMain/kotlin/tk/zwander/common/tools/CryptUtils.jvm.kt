@@ -11,7 +11,7 @@ import java.io.RandomAccessFile
 actual object AuthParamsHandler {
     val tempFile = File(
         AppDirsFactory.getInstance()
-            .getUserDataDir(GradleConfig.appName, null, "Zachary Wander"),
+            .getUserDataDir(GradleConfig.appDataDirectoryName, null, "Zachary Wander"),
         "auth_param.dat",
     )
     val tempFileRaf by lazy {
