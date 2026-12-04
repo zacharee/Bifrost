@@ -62,7 +62,18 @@ fun AboutInfo(
                 ),
             ) {
                 append(stringResource(Res.string.basedOn))
-                append(" ")
+                append(" Bifrost by ")
+                withLink(LinkAnnotation.Url("https://github.com/zacharee")) {
+                    withStyle(
+                        SpanStyle(
+                            color = primaryColor,
+                            textDecoration = TextDecoration.Underline,
+                        ),
+                    ) {
+                        append("Zachary Wander")
+                    }
+                }
+                append(" and ")
                 withLink(LinkAnnotation.Url("https://github.com/nlscc/samloader")) {
                     withStyle(
                         SpanStyle(

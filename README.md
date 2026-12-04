@@ -4,7 +4,9 @@
 * Thank you [henr1kas](https://github.com/henr1kas) for the download method that doesn't require IMEIs!
 
 # Dragon Fast – Samsung Firmware Downloader
-Dragon Fast is a cross-platform Samsung firmware downloader based on Bifrost, with a shared interface for Android, Windows, and Debian-based Linux.
+Dragon Fast is a cross-platform Samsung firmware downloader forked from Bifrost, with a shared interface for Android, Windows, and Debian-based Linux.
+
+The original Bifrost source code was created by [Zachary Wander](https://github.com/zacharee). Dragon Fast is maintained and developed by [Sane Hyuke](https://github.com/SaneHyuke).
 
 Most of Dragon Fast's firmware functionality is based on [Samloader](https://github.com/nlscc/samloader). The Python code has been converted to Kotlin and tweaked to take advantage of some of Kotlin's features.
 

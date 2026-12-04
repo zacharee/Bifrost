@@ -92,8 +92,8 @@
     <string name="security">Security: %1$s</string>
     <!-- Indicates the release date of a given firmware -->
     <string name="release">Release: %1$s</string>
-    <!-- Used for indicating Dragon Fast is based on Bifrost and Samloader -->
-    <string name="basedOn">Based on Bifrost and</string>
+    <!-- Used for introducing projects Dragon Fast is based on -->
+    <string name="basedOn">Based on</string>
     <!-- A version format string, e.g, "v1.2.3" -->
     <string name="version">v%1$s</string>
     <!-- An Android version format string. The format value is a number -->
