@@ -22,8 +22,6 @@ import tk.zwander.common.GradleConfig
 import tk.zwander.common.generated.resources.Res
 import tk.zwander.common.generated.resources.basedOn
 import tk.zwander.common.generated.resources.samloader
-import tk.zwander.common.generated.resources.version
-import tk.zwander.common.generated.resources.zacharyWander
 import tk.zwander.common.util.invoke
 
 @Composable
@@ -41,7 +39,7 @@ fun AboutInfo(
                     fontSize = 16.sp,
                 ),
             ) {
-                append(stringResource(Res.string.version, "${GradleConfig.versionName} © "))
+                append("${GradleConfig.appName} ${GradleConfig.versionName} by ")
 
                 withStyle(
                     SpanStyle(
@@ -49,8 +47,8 @@ fun AboutInfo(
                         textDecoration = TextDecoration.Underline,
                     ),
                 ) {
-                    withLink(LinkAnnotation.Url("https://zwander.dev")) {
-                        append(stringResource(Res.string.zacharyWander))
+                    withLink(LinkAnnotation.Url("https://github.com/SaneHyuke")) {
+                        append("Sane Hyuke")
                     }
                 }
             }

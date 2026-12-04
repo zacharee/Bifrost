@@ -31,7 +31,7 @@ actual object UpdateUtil {
                     controller.triggerUpdateCheckUI()
                 }
                 else -> {
-                    UrlHandler.launchUrl("https://github.com/zacharee/SamloaderKotlin/releases/latest")
+                    UrlHandler.launchUrl("https://github.com/SaneHyuke/Bifrost/releases/latest")
                 }
             }
         } catch (e: Throwable) {

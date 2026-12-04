@@ -9,7 +9,7 @@ actual val ketchDb: DriverFactory
     get() = DriverFactory(
         dbPath = File(
             AppDirsFactory.getInstance()
-                .getUserDataDir(GradleConfig.appName, null, "Zachary Wander"),
+                .getUserDataDir(GradleConfig.appDataDirectoryName, null, "Zachary Wander"),
             "ketch.db",
         ).absolutePath,
     )

@@ -1,42 +1,7 @@
-<?xml version="1.0" encoding="UTF-8" standalone="no"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
-<svg width="100%" height="100%" viewBox="0 0 1024 1024" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
-    <g transform="matrix(1.76857,0,0,2.08554,-343.102,-283.633)">
-        <path d="M773,246.475L773,516.525C773,577.498 714.626,627 642.725,627L324.275,627C252.374,627 194,577.498 194,516.525L194,246.475C194,185.502 252.374,136 324.275,136L642.725,136C714.626,136 773,185.502 773,246.475Z" style="fill:url(#_Linear1);"/>
-    </g>
-    <g transform="matrix(1.8926,0,0,1.8926,1.94391,89.3252)">
-        <g>
-            <g>
-                <g transform="matrix(10.7143,0,0,10.7143,6.42857,149.857)">
-                    <path d="M5,20L19,20L19,18L5,18M19,9L5,9L12,16L19,9Z" style="fill:white;fill-rule:nonzero;stroke:white;stroke-width:0.05px;"/>
-                </g>
-                <g>
-                    <path d="M356,103C226.517,42.266 108,124.583 108,245" style="fill:none;stroke:white;stroke-width:5.28px;stroke-linecap:round;stroke-miterlimit:1.5;"/>
-                    <path d="M347,118C247.854,73.024 126.478,124.063 126,247" style="fill:none;stroke:white;stroke-width:5.28px;stroke-linecap:round;stroke-miterlimit:1.5;"/>
-                    <path d="M325,128C235.752,100.538 144.168,149.371 143,247" style="fill:none;stroke:white;stroke-width:5.28px;stroke-linecap:round;stroke-miterlimit:1.5;"/>
-                    <path d="M312,145C240.078,124.816 162,164.63 162,245" style="fill:none;stroke:white;stroke-width:5.28px;stroke-linecap:round;stroke-miterlimit:1.5;"/>
-                </g>
-            </g>
-            <g>
-                <g transform="matrix(10.7143,0,0,10.7143,6.42857,149.857)">
-                    <path d="M5,20L19,20L19,18L5,18M19,9L5,9L12,16L19,9Z" style="fill:white;fill-rule:nonzero;stroke:white;stroke-width:0.05px;"/>
-                </g>
-                <g>
-                    <path d="M356,103C226.517,42.266 108,124.583 108,245" style="fill:none;stroke:white;stroke-width:5.28px;stroke-linecap:round;stroke-miterlimit:1.5;"/>
-                    <path d="M347,118C247.854,73.024 126.478,124.063 126,247" style="fill:none;stroke:white;stroke-width:5.28px;stroke-linecap:round;stroke-miterlimit:1.5;"/>
-                    <path d="M325,128C235.752,100.538 144.168,149.371 143,247" style="fill:none;stroke:white;stroke-width:5.28px;stroke-linecap:round;stroke-miterlimit:1.5;"/>
-                    <path d="M312,145C240.078,124.816 162,164.63 162,245" style="fill:none;stroke:white;stroke-width:5.28px;stroke-linecap:round;stroke-miterlimit:1.5;"/>
-                </g>
-            </g>
-            <g transform="matrix(8.33333,0,0,8.33333,279,50.3333)">
-                <path d="M19.35,10.03C18.67,6.59 15.64,4 12,4C9.11,4 6.6,5.64 5.35,8.03C2.34,8.36 0,10.9 0,14C0,17.292 2.708,20 6,20L19,20C21.743,20 24,17.743 24,15C24,12.36 21.95,10.22 19.35,10.03Z" style="fill:white;fill-rule:nonzero;"/>
-            </g>
-        </g>
-        <g transform="matrix(8.33333,0,0,8.33333,279,50.3333)">
-            <path d="M19.35,10.03C18.67,6.59 15.64,4 12,4C9.11,4 6.6,5.64 5.35,8.03C2.34,8.36 0,10.9 0,14C0,17.292 2.708,20 6,20L19,20C21.743,20 24,17.743 24,15C24,12.36 21.95,10.22 19.35,10.03Z" style="fill:white;fill-rule:nonzero;"/>
-        </g>
-    </g>
-    <defs>
-        <linearGradient id="_Linear1" x1="0" y1="0" x2="1" y2="0" gradientUnits="userSpaceOnUse" gradientTransform="matrix(576.892,-488.617,576.189,489.212,194.703,625.808)"><stop offset="0" style="stop-color:rgb(96,120,234);stop-opacity:1"/><stop offset="1" style="stop-color:rgb(23,234,217);stop-opacity:1"/></linearGradient>
-    </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#35110F"/>
+  <path fill="#FF7048" d="M104 307c53-17 69-38 76-70 8-33 29-52 61-61l-26-53 68 36c28-11 55-9 77 4l34-50-1 75c25 20 40 48 38 78l51 18-56 25c-16 34-45 53-81 63l-48 49-22-47c-39-10-70-32-92-61l-60 26z"/>
+  <path fill="#35110F" d="M331 231c15-10 36-9 49 4-13 14-34 16-49 6z"/>
+  <path fill="#6F1B14" d="M247 321c44 16 101 7 162-22l-30 38c-43 27-87 30-127 8z"/>
+  <path fill="#FFD08A" d="m186 267 26 13-27 4 17 30c-19-11-33-26-42-44z"/>
 </svg>

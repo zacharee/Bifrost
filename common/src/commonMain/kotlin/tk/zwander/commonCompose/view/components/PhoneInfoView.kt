@@ -96,7 +96,7 @@ fun PhoneInfoView(
                         Button(
                             onClick = {
                                 val urlBuilder =
-                                    URLBuilder("https://github.com/zacharee/SamloaderKotlin/issues/new")
+                                    URLBuilder("https://github.com/SaneHyuke/Bifrost/issues/new")
                                 urlBuilder.parameters["template"] = "imei-database-request.md"
                                 urlBuilder.parameters["title"] =
                                     "[Device IMEI Request] ${phoneInfo?.model}"

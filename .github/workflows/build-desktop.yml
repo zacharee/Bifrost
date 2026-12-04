@@ -1,4 +1,4 @@
-name: Desktop Build
+name: Dragon Fast Desktop Build
 
 on:
   release:
